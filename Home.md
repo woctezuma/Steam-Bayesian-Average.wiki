@@ -1,1 +1,27 @@
 Welcome to the Steam-Bayesian-Average wiki!
+
+# FAQ
+
+1. _Asesprite _appears in the game ranking, although it is not a game. Are softwares supposed to be on this ranking? 
+
+I rely on SteamSpy API, which most generic request does not distinguish between games and softwares.
+
+To check whether an app is a game, I would have to ping Steam API, which is rate-limited, or to send a specific request to SteamSpy API to determine the genres and categories of each app. I have done it before, but the cost-benefit analysis is usually terrible, and it would be over-kill for this Github repository.
+
+In the case of a ranking, it would be easier to check each entry at the top of the ranking, say top 250, just before displaying the ranking, so... I might add this layer of complexity, yet I am not too keen on doing so.
+
+2. I have not heard of most devs on the top of the most acclaimed list.
+
+"The most acclaimed" devs are more or less devs of "the most acclaimed" games. It is not directly computed that way, but both lists should be very similar. When there is one game with many reviews and an overwhelmingly positive appreciation overall, the dev of this game will most likely be near the top of the "acclaimed" ranking. I believe we are more interested in reliability for devs and publishers: if there is a new game developed by this studio, how likely is it that it is good? Is the studio consistently releasing good games (with respect to what their customers expect)?
+
+3. For developer links you could use the '[developer](https://store.steampowered.com/search/?developer=)' parameter for the search, instead of the '[term](https://store.steampowered.com/search/?term=)' parameter. That way you avoid a bunch of extraneous hits.
+
+I have followed your piece of advice. However, the reason why I was using the more generic search form is that there are technical issues with some developers and publishers: SteamSpy provides the list of developers and publishers as a comma-separated string, so whenever a dev has a comma in its name, e.g. 'CAPCOM CO., LTD.', the suffix gets removed, and I don't have the correct URL:
+
+- [correct link](https://store.steampowered.com/search/?developer=CAPCOM CO., LTD.,)
+- [wrong link](https://store.steampowered.com/search/?developer=CAPCOM CO..)
+- [trade-off](https://store.steampowered.com/search/?term=CAPCOM CO..)
+
+4. I feel like Steam reviews are almost irrelevant now: Steam reviews only take into account purchases on the Steam store. If I buy a game from Humble Store, and activate it on Steam, then my review won't be taken into account. We rate games not the games bought on a certain store.
+
+This is wrong. Here is a [counter-example](https://www.resetera.com/threads/pc-gaming-era-may-2018-whats-a-computer.38366/page-90#post-7836486). Only the header at the top of a store page on Steam dismisses reviews tied to other stores. The data which is used for these rankings include all the reviews. 
