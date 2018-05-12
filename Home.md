@@ -12,7 +12,9 @@ In the case of a ranking, it would be easier to check each entry at the top of t
 
 ## I have not heard of devs at the top of the most acclaimed list.
 
-"The most acclaimed" devs are more or less devs of "the most acclaimed" games. It is not directly computed that way, but both lists should be very similar. When there is one game with many reviews and an overwhelmingly positive appreciation overall, the dev of this game will most likely be near the top of the "acclaimed" ranking. I believe we are more interested in reliability for devs and publishers: if there is a new game developed by this studio, how likely is it that it is good? Is the studio consistently releasing good games (with respect to what their customers expect)?
+"The most acclaimed" devs are more or less devs of "the most acclaimed" games. It is not directly computed that way, but both lists should be very similar. When there is one game with many reviews and an overwhelmingly positive appreciation overall, the dev of this game will most likely be near the top of the "acclaimed" ranking.
+
+I believe we are more interested in reliability for devs and publishers: if there is a new game developed by this studio, how likely is it that it is good? Is the studio consistently releasing good games (with respect to what their customers expect)?
 
 ## For developer links you could use the '[developer](https://store.steampowered.com/search/?developer=)' parameter for the search, instead of the '[term](https://store.steampowered.com/search/?term=)' parameter. That way you avoid a bunch of extraneous hits.
 
