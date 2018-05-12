@@ -18,9 +18,9 @@ In the case of a ranking, it would be easier to check each entry at the top of t
 
 I have followed your piece of advice. However, the reason why I was using the more generic search form is that there are technical issues with some developers and publishers: SteamSpy provides the list of developers and publishers as a comma-separated string, so whenever a dev has a comma in its name, e.g. 'CAPCOM CO., LTD.', the suffix gets removed, and I don't have the correct URL:
 
-- [correct link](https://store.steampowered.com/search/?developer=CAPCOM CO., LTD.,)
-- [wrong link](https://store.steampowered.com/search/?developer=CAPCOM CO..)
-- [trade-off](https://store.steampowered.com/search/?term=CAPCOM CO..)
+- [correct link](https://store.steampowered.com/search/?developer=CAPCOM%20CO.%2C%20LTD.)
+- [wrong link](https://store.steampowered.com/search/?developer=CAPCOM%20CO.)
+- [trade-off](https://store.steampowered.com/search/?term=CAPCOM%20CO.)
 
 4. I feel like Steam reviews are almost irrelevant now: Steam reviews only take into account purchases on the Steam store. If I buy a game from Humble Store, and activate it on Steam, then my review won't be taken into account. We rate games not the games bought on a certain store.
 
