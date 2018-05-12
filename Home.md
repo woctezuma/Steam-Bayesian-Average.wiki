@@ -26,4 +26,8 @@ I have followed your piece of advice. However, the reason why I was using the mo
 
 ## I feel like Steam reviews are almost irrelevant now: Steam reviews only take into account purchases on the Steam store. If I buy a game from Humble Store, and activate it on Steam, then my review won't be taken into account. We rate games not the games bought on a certain store.
 
-This is wrong. Here is a [counter-example](https://www.resetera.com/threads/pc-gaming-era-may-2018-whats-a-computer.38366/page-90#post-7836486). Only the header at the top of a store page on Steam dismisses reviews tied to other stores. The data which is used for these rankings include all the reviews. 
+This is wrong. Here is a [counter-example](https://www.resetera.com/threads/pc-gaming-era-may-2018-whats-a-computer.38366/page-90#post-7836486).
+
+Only the scores shown at the top and at the bottom of a store page on Steam dismiss reviews tied to other stores. The reviews still exist and are provided by both Steam and SteamSpy API. So the data which is used for these rankings include all the reviews. 
+
+![Top](https://i.imgur.com/hL8NwOG.png) ![Bottom](https://i.imgur.com/f04mmhY.png)
