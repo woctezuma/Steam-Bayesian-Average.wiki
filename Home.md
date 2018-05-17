@@ -1,5 +1,19 @@
 Welcome to the Steam-Bayesian-Average wiki!
 
+# Vocabulary
+
+## Acclaimed
+
+The higher the ratio of positive reviews, and the more reviews, the more likely a game, a developer or a publisher is *acclaimed*.
+
+## Reliable
+
+The higher the game scores, and the more released games, the more likely a developer or a publisher is *reliable*.
+
+## Established
+
+The most acclaimed its most reviewed games, and the more reliable, the more likely a developer or a publisher is *established*.
+
 # Rankings
 
 Here are rankings for:
