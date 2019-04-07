@@ -6,13 +6,19 @@ Welcome to the Steam-Bayesian-Average wiki!
 
 The higher the ratio of positive reviews, and the more reviews, the more likely a game, a developer or a publisher is *acclaimed*.
 
+![Bayesian Average formula](img/eqn_bayesian_average.png)
+
 ## Reliable
 
 The higher the game scores, and the more released games, the more likely a developer or a publisher is *reliable*.
 
+![Bayesian Average formula](img/eqn_bayesian_average.png)
+
 ## Established
 
 The most acclaimed its most reviewed games, and the more reliable, the more likely a developer or a publisher is *established*.
+
+![Bayesian Average formula with weights](img/eqn_bayesian_average_with_weights.png)
 
 # Rankings
 
