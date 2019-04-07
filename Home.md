@@ -37,6 +37,7 @@ where:
 -   n is the number of released games,
 -   m is the prior mean,
 -   C is the prior dataset size,
+
 and:
 
 ![Weight formula](img/eqn_weight.png)
