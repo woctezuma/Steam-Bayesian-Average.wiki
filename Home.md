@@ -37,14 +37,12 @@ where:
 -   n is the number of released games,
 -   m is the prior mean,
 -   C is the prior dataset size,
-
-and:
+-   $w_i$ is the proportion of reviews which are tied to game *i*,
 
 <img alt="Weight formula" src="img/eqn_weight.png" width="300">
 
 where:
 -   $N_i$ is the number of reviews for game *i*,
--   $w_i$ is the proportion of reviews which are tied to game *i*.
 
 # Rankings
 
