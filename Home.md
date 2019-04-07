@@ -8,17 +8,42 @@ The higher the ratio of positive reviews, and the more reviews, the more likely 
 
 ![Bayesian Average formula](img/eqn_bayesian_average.png)
 
+where:
+-   $x_i$ is 1 if review *i* is positive, 0 otherwise,
+-   n is the number of reviews,
+-   m is the prior mean,
+-   C is the prior dataset size.
+
 ## Reliable
 
 The higher the game scores, and the more released games, the more likely a developer or a publisher is *reliable*.
 
 ![Bayesian Average formula](img/eqn_bayesian_average.png)
 
+where:
+-   $x_i$ is the score for game *i*,
+-   n is the number of released games,
+-   m is the prior mean,
+-   C is the prior dataset size.
+
 ## Established
 
 The most acclaimed its most reviewed games, and the more reliable, the more likely a developer or a publisher is *established*.
 
 ![Bayesian Average formula with weights](img/eqn_bayesian_average_with_weights.png)
+
+where:
+-   $x_i$ is the score for game *i*,
+-   n is the number of released games,
+-   m is the prior mean,
+-   C is the prior dataset size,
+and:
+
+![Weight formula](img/eqn_weight.png)
+
+where:
+-   $N_i$ is the number of reviews for game *i*,
+-   $w_i$ is the proportion of reviews which are tied to game *i*.
 
 # Rankings
 
