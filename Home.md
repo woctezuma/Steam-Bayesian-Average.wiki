@@ -6,7 +6,7 @@ Welcome to the Steam-Bayesian-Average wiki!
 
 The higher the ratio of positive reviews, and the more reviews, the more likely a game, a developer or a publisher is *acclaimed*.
 
-![Bayesian Average formula](img/eqn_bayesian_average.png)
+<img alt="Bayesian Average formula" src="img/eqn_bayesian_average.png" width="450">
 
 where:
 -   $x_i$ is 1 if review *i* is positive, 0 otherwise,
@@ -18,7 +18,7 @@ where:
 
 The higher the game scores, and the more released games, the more likely a developer or a publisher is *reliable*.
 
-![Bayesian Average formula](img/eqn_bayesian_average.png)
+<img alt="Bayesian Average formula" src="img/eqn_bayesian_average.png" width="450">
 
 where:
 -   $x_i$ is the score for game *i*,
@@ -40,7 +40,7 @@ where:
 
 and:
 
-![Weight formula](img/eqn_weight.png)
+<img alt="Weight formula" src="img/eqn_weight.png" width="300">
 
 where:
 -   $N_i$ is the number of reviews for game *i*,
