@@ -23,8 +23,8 @@ The higher the game scores, and the more released games, the more likely a devel
 where:
 -   $x_i$ is the score for game *i*,
 -   n is the number of released games,
--   m is the prior mean,
--   C is the prior dataset size.
+-   m is the prior mean, defined w.r.t. the sampled values for $x_i$,
+-   C is the prior dataset size, defined w.r.t. the sampled values for n.
 
 ## Established
 
@@ -35,8 +35,8 @@ The most acclaimed its most reviewed games, and the more reliable, the more like
 where:
 -   $x_i$ is the score for game *i*,
 -   n is the number of released games,
--   m is the prior mean,
--   C is the prior dataset size,
+-   m is the prior mean, defined w.r.t. the sampled values for $w_i x_i$,
+-   C is the prior dataset size, defined w.r.t. the sampled values for n,
 -   $w_i$ is the proportion of reviews which are tied to game *i*,
 
 <img alt="Weight formula" src="img/eqn_weight.png" width="300">
