@@ -12,7 +12,7 @@ where:
 -   $x_i$ is 1 if review *i* is positive, 0 otherwise,
 -   n is the number of reviews,
 -   m is the prior mean, defined as the average of values for $x_i$ over all the data.
--   C is the prior dataset size, defined as the median of values for n over all the data.
+-   C is the prior dataset size, defined as the average of values for n over all the data.
 
 ## Reliable
 
