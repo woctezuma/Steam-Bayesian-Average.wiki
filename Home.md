@@ -37,9 +37,9 @@ where:
 -   n is the number of released games,
 -   m is the prior mean, defined w.r.t. the sampled values for $w_i x_i$,
 -   C is the prior dataset size, defined w.r.t. the sampled values for n,
--   $w_i$ is the proportion of reviews which are tied to game *i*,
+-   $w_i$ is the proportion of reviews which are tied to game *i*, scaled to n,
 
-<img alt="Weight formula" src="img/eqn_weight.png" width="300">
+<img alt="Weight formula" src="img/eqn_scaled_weight.png" width="300">
 
 where:
 -   $N_i$ is the number of reviews for game *i*,
