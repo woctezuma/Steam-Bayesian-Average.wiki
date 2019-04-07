@@ -30,7 +30,7 @@ where:
 
 The most acclaimed its most reviewed games, and the more reliable, the more likely a developer or a publisher is *established*.
 
-![Bayesian Average formula with weights](img/eqn_bayesian_average_with_weights.png)
+<img alt="Bayesian Average formula with weights" src="img/eqn_bayesian_average_with_weights.png" width="450">
 
 where:
 -   $x_i$ is the score for game *i*,
