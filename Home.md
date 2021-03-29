@@ -17,7 +17,7 @@ The idea behind the concept of a "reliable" entity is that:
 ## Established
 
 The idea behind the concept of an "established" entity is that:
-- ranks should have some inertia so that an entity does not fall in the ranking every time a new game is released (with few reviews),
+- ranks have some inertia so that an entity does not fall in the ranking every time a new game is released (with few reviews),
 - to obtain this inertia and smooth the rank changes, game scores are weighted by their contribution to the total of reviews,
 - other than these changes, "established" and "reliable" are similar concepts.
 
