@@ -1,5 +1,25 @@
 Welcome to the Steam-Bayesian-Average wiki!
 
+# Ideas
+
+## Acclaimed
+
+The idea behind the concept of an "acclaimed" entity (developer or publisher) is that:
+- the distinction between different games is omitted,
+- the reviews for all the games by this entity are aggregated as if we considered a **single** game.
+
+## Reliable
+
+The idea behind the concept of a "reliable" entity is that:
+- the distinction between different games is taken into account,
+- the game scores are aggregated.
+
+## Established
+
+The idea behind the concept of a "reliable" entity is that:
+- ranks should have some inertia so that a dev does not temporarily fall in the ranking after they release a new game with few reviews,
+- to obtain this inertia and smooth the rank changes, game scores are weighted by their contribution to the total of reviews.
+
 # Vocabulary
 
 ## Acclaimed
