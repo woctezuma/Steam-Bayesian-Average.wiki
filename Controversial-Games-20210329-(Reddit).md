@@ -1,5 +1,5 @@
 # Ranking of the most controversial games (Reddit)
-Reference: https://github.com/reddit-archive/reddit/blob/753b17407e9a9dca09558526805922de24133d53/r2/r2/lib/db/_sorts.pyx#L60-L68
+Reference: [Reddit's archived code](https://github.com/reddit-archive/reddit/blob/753b17407e9a9dca09558526805922de24133d53/r2/r2/lib/db/_sorts.pyx#L60-L68)
 
    1.	[PLAYERUNKNOWN'S BATTLEGROUNDS](https://store.steampowered.com/app/578080) (0.541)
    2.	[NBA 2K20](https://store.steampowered.com/app/1089350) (0.515)
